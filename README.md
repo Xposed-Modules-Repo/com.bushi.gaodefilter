@@ -1,0 +1,16 @@
+# 介绍
+
+一个精简高德的Lsposed模块
+
+## 后续打算
+- 目前Lsposed API用的是lagacy 后续会考虑升级到101
+- 可以提出功能适配以及反馈问题
+
+
+## 如何使用？
+1. 阅读release 下的日志 
+2. 确认高德适配版本
+3. 安装 然后Lsposed激活这个模块即可
+
+
+项目地址：https://github.com/UserCrazyLove/GaodeFilter
